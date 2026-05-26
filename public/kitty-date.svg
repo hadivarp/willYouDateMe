@@ -1,0 +1,45 @@
+<svg width="360" height="300" viewBox="0 0 360 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card" x1="64" y1="28" x2="296" y2="258" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9FB"/>
+      <stop offset="1" stop-color="#FFE3EC"/>
+    </linearGradient>
+    <linearGradient id="bow" x1="198" y1="66" x2="278" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6A8C2"/>
+      <stop offset="1" stop-color="#E8759D"/>
+    </linearGradient>
+    <filter id="softShadow" x="35" y="12" width="290" height="274" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45 0 0 0 0 0.15 0 0 0 0 0.25 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_kitty"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_kitty" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)">
+    <rect x="70" y="36" width="220" height="220" rx="56" fill="url(#card)"/>
+    <circle cx="93" cy="75" r="13" fill="#FFEAF1"/>
+    <circle cx="272" cy="210" r="18" fill="#FFF4F7"/>
+    <path d="M113 129C105 91 126 62 153 80L166 92C175 88 185 88 194 92L207 80C234 62 255 91 247 129C253 139 257 152 257 166C257 212 224 238 180 238C136 238 103 212 103 166C103 152 107 139 113 129Z" fill="#FFFFFF"/>
+    <path d="M124 122C119 94 130 81 149 91L166 106C175 101 185 101 194 106L211 91C230 81 241 94 236 122" fill="#F8D7E3"/>
+    <ellipse cx="148" cy="163" rx="11" ry="14" fill="#52263A"/>
+    <ellipse cx="212" cy="163" rx="11" ry="14" fill="#52263A"/>
+    <circle cx="151" cy="158" r="4" fill="white"/>
+    <circle cx="215" cy="158" r="4" fill="white"/>
+    <path d="M178 177C178.9 175.7 181.1 175.7 182 177L185 181C186.2 182.7 185 185 183 185H177C175 185 173.8 182.7 175 181L178 177Z" fill="#E8759D"/>
+    <path d="M180 185C180 193 172 197 164 193" stroke="#52263A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M180 185C180 193 188 197 196 193" stroke="#52263A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M129 180C108 174 92 173 78 177" stroke="#C995A7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M129 193C109 194 94 199 83 207" stroke="#C995A7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M231 180C252 174 268 173 282 177" stroke="#C995A7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M231 193C251 194 266 199 277 207" stroke="#C995A7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M211 93C216 72 237 63 253 78C266 68 282 80 276 97C270 115 244 115 228 101C220 107 214 104 211 93Z" fill="url(#bow)"/>
+    <circle cx="236" cy="91" r="10" fill="#D95E8A"/>
+    <path d="M92 110C101 107 104 104 107 95C110 104 113 107 122 110C113 113 110 116 107 125C104 116 101 113 92 110Z" fill="#F6A8C2"/>
+    <path d="M250 58C257 56 260 53 262 46C264 53 267 56 274 58C267 60 264 63 262 70C260 63 257 60 250 58Z" fill="#F6A8C2"/>
+    <path d="M244 231C251 229 254 226 256 219C258 226 261 229 268 231C261 233 258 236 256 243C254 236 251 233 244 231Z" fill="#F6A8C2"/>
+  </g>
+</svg>
